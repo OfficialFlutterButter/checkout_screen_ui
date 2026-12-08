@@ -4,8 +4,7 @@ part of 'checkout_page.dart';
 /// line item
 class _TaxListItem extends StatefulWidget {
   const _TaxListItem(
-      {required super.key, required _CheckoutViewModel viewModel})
-      : _viewModel = viewModel;
+      {required super.key, required this._viewModel});
 
   final _CheckoutViewModel _viewModel;
 

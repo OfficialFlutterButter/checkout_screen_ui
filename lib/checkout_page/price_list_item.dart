@@ -6,8 +6,7 @@ class _PriceListItem extends StatefulWidget {
   const _PriceListItem(
       {super.key,
       required this.priceItem,
-      required _CheckoutViewModel viewModel})
-      : _viewModel = viewModel;
+      required this._viewModel});
 
   final PriceItem priceItem;
   final _CheckoutViewModel _viewModel;

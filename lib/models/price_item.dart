@@ -12,11 +12,10 @@ class PriceItem {
   PriceItem(
       {required this.name,
       this.description,
-      required int quantity,
+      required this._quantity,
       required this.itemCostCents,
       this.canEditQuantity = true,
-      this.image})
-      : _quantity = quantity;
+      this.image});
 
   /// The name of the item to be displayed at checkout
   /// ex: 'Product A'
