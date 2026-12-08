@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.0 - December 8, 2026
+
+### Breaking changes
+- Require Dart `^3.13.0` and Flutter `>=3.47.0`, matching `text_form_field_wrapper` 2.0.x. Apps on older SDKs stay on 1.1.1.
+- Depend on `text_form_field_wrapper: ^2.0.1` (was `^1.0.0`). `material_ui` becomes a transitive dependency.
+
+### Unchanged
+- No public API changes from 1.1.1.
+- This package still imports `package:flutter/material.dart`. The move to `package:material_ui` is tracked in #15 and is not part of this release.
+- Card form field colors are the same as 1.1.1 with `text_form_field_wrapper` 1.1.0 in dark Material 3, seeded light Material 3, and Material 2 light, under a `MaterialApp` from `package:flutter/material.dart`. `text_form_field_wrapper` 2.0.1 restores that theme following (text_form_field_wrapper#17).
+
 ## 1.1.1
 
 - Card numbers: validate by brand length and Luhn. Visa 13/16/19, Mastercard 16, Amex 15 (grouped 4-6-5), Discover, JCB, and UnionPay 16–19, Diners 14–19, unrecognized brands 12–19. A number that fails Luhn, such as `4242 4242 4242 4241`, is rejected.

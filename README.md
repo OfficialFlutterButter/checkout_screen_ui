@@ -13,8 +13,10 @@ In the `pubspec.yaml` of your Flutter project, add:
 
 ```yaml
 dependencies:
-  checkout_screen_ui: ^1.1.1
+  checkout_screen_ui: ^2.0.0
 ```
+
+2.0.0 requires Dart `^3.13.0` and Flutter `>=3.47.0`. Apps on older SDKs stay on 1.1.1.
 
 Import the barrel (recommended) or specific libraries:
 

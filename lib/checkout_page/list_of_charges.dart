@@ -2,8 +2,8 @@ part of 'checkout_page.dart';
 
 class _ListOfCharges extends StatelessWidget {
   const _ListOfCharges({
-    required _CheckoutViewModel viewModel,
-  }) : _viewModel = viewModel;
+    required this._viewModel,
+  });
 
   final _CheckoutViewModel _viewModel;
 

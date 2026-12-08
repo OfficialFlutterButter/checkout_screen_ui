@@ -3,16 +3,15 @@ part of 'checkout_page.dart';
 class _ChargeAmountDisplay extends StatefulWidget {
   const _ChargeAmountDisplay({
     super.key,
-    required _CheckoutViewModel viewModel,
+    required this._viewModel,
     // required bool isOpen,
     // required ScrollController scrollController,
-    required double initHeight,
+    required this._initHeight,
     // required String priceString,
     // required this.textKey,
     // required this.textWhileClosed,
-  })  : _viewModel = viewModel,
-        // _isOpen = isOpen,
-        _initHeight = initHeight;
+  });
+  // _isOpen = isOpen;
   // _priceString = viewModel.data.totalPrice;
 
   // final bool _isOpen;
